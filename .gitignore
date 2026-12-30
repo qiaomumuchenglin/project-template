@@ -1,0 +1,55 @@
+# 本地凭据与签名文件
+.env
+.env.*
+!.env.example
+!.env.sample
+*.key
+*.pem
+*.p12
+*.pfx
+*.jks
+*.keystore
+*.mobileprovision
+id_rsa
+id_ed25519
+
+# 工作站、脚本依赖与临时文件
+.DS_Store
+Thumbs.db
+desktop.ini
+.vs/
+.idea/
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+node_modules/
+*.blend[0-9]*
+/builds/
+
+# Unity 工程位于仓库根目录或 game/
+/Library/
+/Temp/
+/Logs/
+/UserSettings/
+/obj/
+/game/Library/
+/game/Temp/
+/game/Logs/
+/game/UserSettings/
+/game/obj/
+
+# Godot 的缓存目录。保留 *.import 文件
+.godot/
+.import/
+export_credentials.cfg
+
+# Unreal Engine。保留 Build/、Content/ 和第三方插件的二进制依赖
+/DerivedDataCache/
+/Intermediate/
+/Saved/
+/Binaries/
+/game/DerivedDataCache/
+/game/Intermediate/
+/game/Saved/
+/game/Binaries/

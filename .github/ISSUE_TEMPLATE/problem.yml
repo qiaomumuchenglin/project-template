@@ -1,0 +1,25 @@
+name: 问题报告
+description: 记录模型、材质、动画或游戏运行中的异常
+title: "[问题] "
+body:
+  - type: input
+    id: environment
+    attributes:
+      label: 使用的软件、版本与平台
+      placeholder: 例如，Blender 4.2，Windows 11
+    validations:
+      required: true
+  - type: textarea
+    id: reproduce
+    attributes:
+      label: 怎样复现？
+      description: 从哪个文件或场景开始，依次做了什么？
+    validations:
+      required: true
+  - type: textarea
+    id: result
+    attributes:
+      label: 预期和实际结果有什么差异？
+      description: 可以附截图或简短日志。请先移除隐私信息和访问凭据。
+    validations:
+      required: true

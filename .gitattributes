@@ -1,0 +1,13 @@
+* text=auto
+*.md text eol=lf
+*.yml text eol=lf
+*.sh text eol=lf
+*.bat text eol=crlf
+*.cmd text eol=crlf
+
+*.blend binary
+*.glb binary
+*.psd binary
+*.exr binary
+*.uasset binary
+*.umap binary

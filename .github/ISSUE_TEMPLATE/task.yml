@@ -1,0 +1,24 @@
+name: 制作任务
+description: 定义一次可检查的制作或开发目标
+title: "[制作] "
+body:
+  - type: textarea
+    id: goal
+    attributes:
+      label: 这次要做出什么？
+      placeholder: 例如，完成纸灯笼的低模并导入测试场景。
+    validations:
+      required: true
+  - type: textarea
+    id: acceptance
+    attributes:
+      label: 怎样算完成？
+      description: 写出可以检查的条件，每行一条。
+      placeholder: "例如，模型高 1 米，底座落地，旋转一周没有缺面。"
+    validations:
+      required: true
+  - type: input
+    id: target
+    attributes:
+      label: 工作文件或场景
+      placeholder: source/lantern/lantern.blend
